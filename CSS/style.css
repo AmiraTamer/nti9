@@ -1,0 +1,97 @@
+.home{
+    /* width: 90%; */
+    background-color: rgb(226, 17, 245);
+    margin: auto;
+    display: flex;
+}
+    .l-sec{
+        width: 50%;
+        padding: 40px;
+        color: white;
+
+        h1 {
+                font-size: 70px;
+        }
+        p{
+            width: 80%;
+            color: gray;
+            margin-bottom: 50px;
+        }
+
+        .button1{
+            color: white;
+            background-color:rgb(11, 118, 218) ;
+            padding: 20px;
+            border-radius: 10px;
+            border: none;
+            margin-right: 10px;
+            transition: transform .5s ease;
+             i{
+        transition: transform .5s ease;
+    }
+        }
+.button1:hover{
+    transform: translateY(-10px);
+    i{
+        transform: translateX(5px);
+    }
+}
+          .button2{
+            color:rgb(11, 118, 218);
+            padding: 20px;
+            border-radius: 10px;
+            border-color: rgb(11, 118, 218);
+            transition: transform .5s ease;
+                 i{
+        transition: transform .5s ease;
+    }
+        }
+    }
+
+    .button2:hover{
+    transform: translateY(-10px);
+   background-color: rgb(11, 118, 218);
+   color: white;
+  
+}
+
+    .r-sec{
+        width: 35%;
+        padding: 50px 50px 50px 50px ;
+        background-color: rgb(214, 231, 246);
+        margin: 50px;
+        text-align: center;
+        align-items: center;
+        border-radius: 20px;
+        box-shadow: 1px 1px 10px 1px rgb(204, 202, 202);
+        /* transition: all ease; */
+         animation-name: y;
+    animation-duration: 1s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+        i{
+            font-size: 100px;
+            color:rgb(11, 118, 218) ;
+            /* animation-name: bigger;
+            animation: scale 1s linear infinite; */
+            /* transition: transform 0.5s ease; */
+               animation-name: y;
+    animation-duration: 1s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+
+        }
+
+     
+    }
+
+@keyframes y {
+    0% {
+        transform: translateY(1px);
+    }
+
+    100% {
+        transform: translateY(12px);
+    }
+}
+
